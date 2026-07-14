@@ -124,14 +124,15 @@ Arquitetura de software, UML, levantamento e análise de requisitos, documentaç
 
 ---
 
-### Contribuições
+### Estatísticas no GitHub
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/409ba5/JmCassemiro" alt="Calendário de contribuições de João Marcos" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=JmCassemiro&show_icons=true&include_all_commits=true&rank_icon=github&theme=github_dark&hide_border=true" alt="Estatísticas do GitHub de João Marcos" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=JmCassemiro&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Linguagens mais utilizadas por João Marcos" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/JmCassemiro/JmCassemiro/output/github-contribution-grid-snake.svg" alt="Animação das contribuições de João Marcos" />
+  <img height="170" src="https://streak-stats.demolab.com?user=JmCassemiro&theme=github-dark-blue&hide_border=true" alt="Sequência de contribuições de João Marcos" />
 </p>
 
 ---
