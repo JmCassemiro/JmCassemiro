@@ -15,7 +15,7 @@
 
 ---
 
-### Sobre mim
+### 👨‍💻 Sobre mim
 
 Sou estudante de Engenharia de Software no INATEL, com foco em desenvolvimento back-end. Tenho interesse em projetar serviços confiáveis, APIs REST bem definidas, integrações assíncronas e soluções orientadas a dados.
 
@@ -27,9 +27,9 @@ Gosto de entender o "porquê" por trás das soluções e aplicar conceitos sóli
 
 ---
 
-### Tecnologias
+### 🧰 Tecnologias
 
-#### Linguagens, back-end e desenvolvimento web
+#### ⚙️ Linguagens, back-end e desenvolvimento web
 
 <p>
   <a href="https://go.dev/doc/" title="Go"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" width="32" alt="Go"/></a>
@@ -45,9 +45,11 @@ Gosto de entender o "porquê" por trás das soluções e aplicar conceitos sóli
   <a href="https://developer.android.com/studio" title="Android Studio"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" width="32" alt="Android Studio"/></a>
 </p>
 
-Desenvolvimento de aplicações e APIs com Go, Python e Java, complementado por tecnologias web para interfaces, integrações e documentação de serviços.
+<br>
 
-#### Dados e mensageria
+> Desenvolvimento de aplicações e APIs com Go, Python e Java, complementado por tecnologias web para interfaces, integrações e documentação de serviços.
+
+#### 🗄️ Dados e mensageria
 
 <p>
   <a href="https://www.postgresql.org/docs/" title="PostgreSQL"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="32" alt="PostgreSQL"/></a>
@@ -59,19 +61,24 @@ Desenvolvimento de aplicações e APIs com Go, Python e Java, complementado por 
   <a href="https://www.rabbitmq.com/docs" title="RabbitMQ"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg" width="32" alt="RabbitMQ"/></a>
 </p>
 
-Experiência com SQL, modelagem de dados, ORMs, caches e comunicação assíncrona por filas para compor serviços desacoplados.
+<br>
 
-#### Qualidade e APIs
+> Experiência com SQL, modelagem de dados, ORMs, caches e comunicação assíncrona por filas para compor serviços desacoplados.
+
+#### 🧪 Qualidade e APIs
 
 <p>
   <a href="https://learning.postman.com/docs/" title="Postman"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="32" alt="Postman"/></a>
+  <a href="https://swagger.io/docs/" title="Swagger"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" width="32" alt="Swagger"/></a>
   <a href="https://docs.cypress.io/" title="Cypress"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg" width="32" alt="Cypress"/></a>
   <a href="https://playwright.dev/docs/intro" title="Playwright"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="32" alt="Playwright"/></a>
 </p>
 
-Testes de APIs e aplicações, validação de fluxos, automação de cenários e suporte à construção de contratos mais confiáveis.
+<br>
 
-#### DevOps e CI/CD
+> Documentação e testes de APIs, validação de fluxos, automação de cenários e suporte à construção de contratos mais confiáveis.
+
+#### 🚀 DevOps e CI/CD
 
 <p>
   <a href="https://docs.docker.com/" title="Docker"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="32" alt="Docker"/></a>
@@ -82,9 +89,11 @@ Testes de APIs e aplicações, validação de fluxos, automação de cenários e
   <a href="https://docs.github.com/" title="GitHub"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="32" alt="GitHub"/></a>
 </p>
 
-Containerização, automação de builds, pipelines de integração e entrega contínua, versionamento e colaboração em repositórios Git.
+<br>
 
-#### Ferramentas de código
+> Containerização, automação de builds, pipelines de integração e entrega contínua, versionamento e colaboração em repositórios Git.
+
+#### 💻 Ferramentas de código
 
 <p>
   <a href="https://code.visualstudio.com/docs" title="Visual Studio Code"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="32" alt="Visual Studio Code"/></a>
@@ -92,9 +101,11 @@ Containerização, automação de builds, pipelines de integração e entrega co
   <a href="https://docs.cursor.com/" title="Cursor"><img src="https://cdn.simpleicons.org/cursor" width="32" alt="Cursor"/></a>
 </p>
 
-Ambientes de desenvolvimento apoiados por extensões, automações e assistência de código para manter produtividade e consistência.
+<br>
 
-#### IA no fluxo de desenvolvimento
+> Ambientes de desenvolvimento apoiados por extensões, automações e assistência de código para manter produtividade e consistência.
+
+#### 🤖 IA no fluxo de desenvolvimento
 
 <p>
   <a href="https://docs.anthropic.com/en/docs/claude-code/overview" title="Claude Code"><img src="https://cdn.simpleicons.org/anthropic" width="32" alt="Claude Code"/></a>
@@ -103,15 +114,17 @@ Ambientes de desenvolvimento apoiados por extensões, automações e assistênci
   <a href="https://modelcontextprotocol.io/" title="Model Context Protocol"><img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" height="32" alt="Model Context Protocol"/></a>
 </p>
 
-Utilizo agentes de IA como Claude Code, GitHub Copilot CLI e Codex para apoiar investigação, implementação, revisão e automação. Também trabalho com Skills e MCPs (Model Context Protocol) para conectar esses agentes a ferramentas, documentação e fluxos de trabalho de engenharia de forma contextual e controlada.
+<br>
 
-#### Engenharia de software e gestão de projetos
+> Utilizo agentes de IA como Claude Code, GitHub Copilot CLI e Codex para apoiar investigação, implementação, revisão e automação. Também trabalho com Skills e MCPs (Model Context Protocol) para conectar esses agentes a ferramentas, documentação e fluxos de trabalho de engenharia de forma contextual e controlada.
+
+#### 🧭 Engenharia de software e gestão de projetos
 
 Arquitetura de software, UML, levantamento e análise de requisitos, documentação técnica, Kanban e gestão de projetos de software. Esses elementos orientam a organização das soluções desde a definição dos fluxos até sua evolução.
 
 ---
 
-### Foco atual
+### 🎯 Foco atual
 
 - Construção de APIs REST e serviços back-end escaláveis, com atenção a contratos, validações e experiência de integração.
 - Arquitetura de software, SOLID, padrões de projeto e separação clara de responsabilidades entre componentes.
@@ -124,7 +137,7 @@ Arquitetura de software, UML, levantamento e análise de requisitos, documentaç
 
 ---
 
-### Estatísticas no GitHub
+### 📊 Estatísticas no GitHub
 
 <p align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=JmCassemiro&show_icons=true&include_all_commits=true&rank_icon=github&theme=github_dark&hide_border=true" alt="Estatísticas do GitHub de João Marcos" />
