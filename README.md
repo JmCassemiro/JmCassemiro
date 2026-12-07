@@ -17,7 +17,7 @@
 
 ### 👨‍💻 Sobre mim
 
-Sou estudante de Engenharia de Software no INATEL, com foco em desenvolvimento back-end. Tenho interesse em projetar serviços confiáveis, APIs REST bem definidas, integrações assíncronas e soluções orientadas a dados.
+Bacharelado em Engenharia de Software no INATEL, com foco em desenvolvimento back-end. Tenho interesse em projetar serviços confiáveis, APIs REST bem definidas, integrações assíncronas e soluções orientadas a dados.
 
 Meu repertório reúne arquitetura de software, modelagem de dados, bancos relacionais e não relacionais, mensageria e práticas de DevOps. Busco aplicar princípios como SOLID, padrões de projeto e testes automatizados para construir sistemas modulares, escaláveis e sustentáveis.
 
